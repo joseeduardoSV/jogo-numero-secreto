@@ -20,7 +20,7 @@ Um jogo interativo de adivinhação desenvolvido no curso de programação da Al
 - **JavaScript** (Lógica do jogo)
 - **ResponsiveVoice.js** (API de texto para fala)
 
-## ▶️ Como executar
+## ▶️ Como executar o Projeto em sua máquina
 
 1. Clone este repositório.
 2. Abra o arquivo `index.html` no seu navegador preferido.
